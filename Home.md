@@ -3,13 +3,13 @@
 
 Lorsque que le client veut faire un ping avec un nom de domaine pleinement qualifié qui est soit externe ou interne au réseau, il a une erreur avec l’adresse donnée
 
-[ping](ex1/ping_img1.png)
+[ping](https://github.com/Ann-Lore/troubleshooting_DNS/blob/main/ex1/ping_img1.png)
 
 ### Collecte des symptômes
 
 Lors d’un ping de la direction vers google, on obtient l’erreur suivante, cela a pour but de montrer qu’on arrive pas atteindre ce FQDN. 
 
-![ping](ex1/ping_img2.png)
+[ping](https://github.com/Ann-Lore/troubleshooting_DNS/blob/main/ex1/ping_img2.png)
 
 Lors de ce ping, toujours de la direction vers google, sur Wireshark, on constate que la requête DNS a été refusée ce qui signifie que la requête est bien arrivée au résolveur mais qu’il refuse de répondre.
 
