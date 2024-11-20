@@ -3,7 +3,7 @@
 
 Lorsque que le client veut faire un ping avec un nom de domaine pleinement qualifié qui est soit externe ou interne au réseau, il a une erreur avec l’adresse donnée
 
-![ping](ex1/ping_img1.png)
+[ping](ex1/ping_img1.png)
 
 ### Collecte des symptômes
 
